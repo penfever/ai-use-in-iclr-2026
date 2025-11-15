@@ -1,0 +1,155 @@
+[
+  {
+    "paper_number": 4028,
+    "title": "Caption supervision enables robust learners: a controlled study of distributionally robust model training",
+    "blind_note_id": "uOK60D3t8Ek",
+    "blind_note": {
+      "id": "uOK60D3t8Ek",
+      "original": null,
+      "cdate": 1663753551263,
+      "pdate": 1675279800000,
+      "odate": 1664468100000,
+      "mdate": 1663753551263,
+      "tcdate": 1663753551263,
+      "tmdate": 1676330857536,
+      "ddate": null,
+      "number": 4028,
+      "content": {
+        "title": "Caption supervision enables robust learners: a controlled study of distributionally robust model training",
+        "authorids": [
+          "~Benjamin_Feuer1",
+          "~Ameya_Joshi2",
+          "~Chinmay_Hegde1"
+        ],
+        "authors": [
+          "Benjamin Feuer",
+          "Ameya Joshi",
+          "Chinmay Hegde"
+        ],
+        "keywords": [
+          "self-supervised learning",
+          "computer vision",
+          "effective robustness",
+          "vision language",
+          "CLIP",
+          "ImageNet",
+          "LAION",
+          "CC12M",
+          "YFCC"
+        ],
+        "TL;DR": "We introduce CaptionNet, a fully captioned, fully supervised dataset with ImageNet-compliant labels, and through experiment,  show how the choice of loss function, data filtration and supervision strategy enable robust computer vision.",
+        "abstract": "Vision language models like CLIP are robust to natural distribution shifts, in part because CLIP learns on unstructured data using a technique called caption supervision; the model inteprets image-linked texts as ground-truth labels. In a carefully controlled comparison study, we show that CNNs trained on a standard cross-entropy loss can also benefit from caption supervision, in some cases even more than VL models, on the same data. To facilitate future experiments with high-accuracy caption-supervised models, we introduce CaptionNet, one piece of which is a class-balanced, fully supervised dataset with over 50,000 new human-labeled ImageNet-compliant samples which includes web-scraped captions. In a series of experiments on CaptionNet, we show how the choice of loss function, data filtration and supervision strategy enable robust computer vision.",
+        "anonymous_url": "I certify that there is no URL (e.g., github page) that could be used to find authors\u2019 identity.",
+        "no_acknowledgement_section": "I certify that there is no acknowledgement section in this submission for double blind review.",
+        "code_of_ethics": "I acknowledge that I and all co-authors of this work have read and commit to adhering to the ICLR Code of Ethics",
+        "submission_guidelines": "Yes",
+        "resubmission": "No",
+        "student_author": "Yes",
+        "Please_choose_the_closest_area_that_your_submission_falls_into": "Unsupervised and Self-supervised learning",
+        "paperhash": "feuer|caption_supervision_enables_robust_learners_a_controlled_study_of_distributionally_robust_model_training",
+        "pdf": "/pdf/783d8af61ef2f435390f86c8081c0c0042ecbce6.pdf",
+        "supplementary_material": "/attachment/55e0dc37085841dbe449ec56031d91ccc96d751a.zip",
+        "_bibtex": "@misc{\nfeuer2023caption,\ntitle={Caption supervision enables robust learners: a controlled study of distributionally robust model training},\nauthor={Benjamin Feuer and Ameya Joshi and Chinmay Hegde},\nyear={2023},\nurl={https://openreview.net/forum?id=Rkk51I-BpMH}\n}",
+        "venue": "Submitted to ICLR 2023",
+        "venueid": "ICLR.cc/2023/Conference"
+      },
+      "forum": "uOK60D3t8Ek",
+      "referent": null,
+      "invitation": "ICLR.cc/2023/Conference/-/Submission",
+      "replyto": null,
+      "readers": [
+        "ICLR.cc/2023/Conference",
+        "~Benjamin_Feuer1",
+        "~Ameya_Joshi2",
+        "~Chinmay_Hegde1"
+      ],
+      "nonreaders": [],
+      "signatures": [
+        "~Benjamin_Feuer1"
+      ],
+      "writers": [
+        "ICLR.cc/2023/Conference",
+        "~Benjamin_Feuer1",
+        "~Ameya_Joshi2",
+        "~Chinmay_Hegde1"
+      ],
+      "tauthor": "bf996@nyu.edu"
+    },
+    "pdf_path": null,
+    "pdf_fetch_error": "{'name': 'NotFoundError', 'message': 'The Note uOK60D3t8Ek was not found (2025-11-15-3958475)', 'status': 404, 'details': {'path': 'id', 'value': 'uOK60D3t8Ek', 'reqId': '2025-11-15-3958475'}}",
+    "full_note_id": "uOK60D3t8Ek",
+    "full_note": {
+      "id": "uOK60D3t8Ek",
+      "original": null,
+      "cdate": 1663753551263,
+      "pdate": 1675279800000,
+      "odate": 1664468100000,
+      "mdate": 1663753551263,
+      "tcdate": 1663753551263,
+      "tmdate": 1676330857536,
+      "ddate": null,
+      "number": 4028,
+      "content": {
+        "title": "Caption supervision enables robust learners: a controlled study of distributionally robust model training",
+        "authorids": [
+          "~Benjamin_Feuer1",
+          "~Ameya_Joshi2",
+          "~Chinmay_Hegde1"
+        ],
+        "authors": [
+          "Benjamin Feuer",
+          "Ameya Joshi",
+          "Chinmay Hegde"
+        ],
+        "keywords": [
+          "self-supervised learning",
+          "computer vision",
+          "effective robustness",
+          "vision language",
+          "CLIP",
+          "ImageNet",
+          "LAION",
+          "CC12M",
+          "YFCC"
+        ],
+        "TL;DR": "We introduce CaptionNet, a fully captioned, fully supervised dataset with ImageNet-compliant labels, and through experiment,  show how the choice of loss function, data filtration and supervision strategy enable robust computer vision.",
+        "abstract": "Vision language models like CLIP are robust to natural distribution shifts, in part because CLIP learns on unstructured data using a technique called caption supervision; the model inteprets image-linked texts as ground-truth labels. In a carefully controlled comparison study, we show that CNNs trained on a standard cross-entropy loss can also benefit from caption supervision, in some cases even more than VL models, on the same data. To facilitate future experiments with high-accuracy caption-supervised models, we introduce CaptionNet, one piece of which is a class-balanced, fully supervised dataset with over 50,000 new human-labeled ImageNet-compliant samples which includes web-scraped captions. In a series of experiments on CaptionNet, we show how the choice of loss function, data filtration and supervision strategy enable robust computer vision.",
+        "anonymous_url": "I certify that there is no URL (e.g., github page) that could be used to find authors\u2019 identity.",
+        "no_acknowledgement_section": "I certify that there is no acknowledgement section in this submission for double blind review.",
+        "code_of_ethics": "I acknowledge that I and all co-authors of this work have read and commit to adhering to the ICLR Code of Ethics",
+        "submission_guidelines": "Yes",
+        "resubmission": "No",
+        "student_author": "Yes",
+        "Please_choose_the_closest_area_that_your_submission_falls_into": "Unsupervised and Self-supervised learning",
+        "paperhash": "feuer|caption_supervision_enables_robust_learners_a_controlled_study_of_distributionally_robust_model_training",
+        "pdf": "/pdf/783d8af61ef2f435390f86c8081c0c0042ecbce6.pdf",
+        "supplementary_material": "/attachment/55e0dc37085841dbe449ec56031d91ccc96d751a.zip",
+        "_bibtex": "@misc{\nfeuer2023caption,\ntitle={Caption supervision enables robust learners: a controlled study of distributionally robust model training},\nauthor={Benjamin Feuer and Ameya Joshi and Chinmay Hegde},\nyear={2023},\nurl={https://openreview.net/forum?id=Rkk51I-BpMH}\n}",
+        "venue": "Submitted to ICLR 2023",
+        "venueid": "ICLR.cc/2023/Conference"
+      },
+      "forum": "uOK60D3t8Ek",
+      "referent": null,
+      "invitation": "ICLR.cc/2023/Conference/-/Submission",
+      "replyto": null,
+      "readers": [
+        "ICLR.cc/2023/Conference",
+        "~Benjamin_Feuer1",
+        "~Ameya_Joshi2",
+        "~Chinmay_Hegde1"
+      ],
+      "nonreaders": [],
+      "signatures": [
+        "~Benjamin_Feuer1"
+      ],
+      "writers": [
+        "ICLR.cc/2023/Conference",
+        "~Benjamin_Feuer1",
+        "~Ameya_Joshi2",
+        "~Chinmay_Hegde1"
+      ],
+      "tauthor": "bf996@nyu.edu"
+    },
+    "reviews": []
+  }
+]
